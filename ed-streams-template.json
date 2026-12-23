@@ -95,7 +95,7 @@
     "requiredStreamExpressions": [
       {
         "expression": "merge(slice(resolution(streams, '2160p'), 0, 3),resolution(streams, '1440p', '1080p', '720p', '480p', 'Unknown'))",
-        "enabled": true
+        "enabled": false
       }
     ],
     "regexOverrides": [],
@@ -301,7 +301,7 @@
         "enabled": true,
         "options": {
           "name": "Torrentio",
-          "timeout": 50000,
+          "timeout": 60000,
           "resources": [
             "stream",
             "catalog",
