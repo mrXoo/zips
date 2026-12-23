@@ -301,7 +301,7 @@
         "enabled": true,
         "options": {
           "name": "Torrentio",
-          "timeout": 60000,
+          "timeout": 50000,
           "resources": [
             "stream",
             "catalog",
