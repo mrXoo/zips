@@ -531,6 +531,7 @@
         "expression": "/* Limit 4K to three streams */ slice(resolution(streams, '2160p'), 3)",
         "enabled": true
       }
-    ]
+    ],
+    "excludeUncached": true
   }
 }
